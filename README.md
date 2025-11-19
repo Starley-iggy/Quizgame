@@ -41,4 +41,4 @@ Voorbeelden van vragen
 
 "Wat is de grootste vogel die niet kan vliegen?" → struisvogel
    ```bash
-   javac QuizGame.java
+   java QuizGame.java
